@@ -1,0 +1,70 @@
+#1 RULE
+DO NOT CHANGE ANYTHING ABOUT HOW THE GAME LOOKS OR FEELS OR ANYTHING WITH REGARDS TO UI ETC
+IF YOU HAVE ONLY UKBUTTERCUP ON, THE EXPERIENCE SHOULD BE ****EXACTLY**** THE SAME AS THE VANILLA ULTRAKILL EXPERIENCE
+
+
+priority:
+enemies - x
+levels - x
+unit testing - x
+weapons - x
+settings - x
+ui button creator - x
+scene patching - x
+prefab patching - x
+blah blah blah
+
+
+
+levels -- NOT IMPLEMENTED
+- list of all levels can be obtained, including custom levels
+
+- functional mission restart and death before checkpoint for custom levels
+- load custom level from assetbundle
+- create custom level at runtime
+
+enemies -- NOT IMPLEMENTED
+- list of all enemies can be obtained, including custom enemies
+
+- register custom enemy to bestiary, sandbox, and cybergrind
+- create custom enemy at runtime
+
+custom weapons -- NOT IMPLEMENTED
+- list of all weapons, variants, slots, etc can be obtained, including custom weapons
+
+- register custom weapon to arsenal and terminal
+- custom weapon slots
+- create custom weapon at runtime
+
+custom settings -- NOT IMPLEMENTED
+- create custom settings in the vanilla settings menu e.g. controls, advanced options, graphics settings, the works. . .
+- custom settings appear in buttercup configs for ur mods
+
+scene patching -- NOT IMPLEMENTED
+- patch scene with .scenepatch file
+- several utilities for making scene patches compatible with other ones
+- create scene patch at runtime
+
+prefab patching -- NOT IMPLEMENTED
+- patch scene with .prefabpatch file
+- enemies have accessory points, aka hat, waist, glasses, etc.
+- create prefab patch at runtime
+
+ui button creator -- NOT IMPLEMENTED
+- every bit of ui in the game can be patched to include extra buttons
+- ensure buttons dont overlap
+
+configs -- NOT IMPLEMENTED
+- basically pluginconfigurator but in ukbuttercup and different a bit
+
+cheats registering -- NOT IMPLEMENTED
+- easily register cheats
+
+custom cybergrind rules and alternate wave types -- NOT IMPLEMENTED
+- create cybergrind rules for enemies like mirror reaper has
+- create custom wave types that function entirely different from other wave types
+
+unit testing -- NOT IMPLEMENTED
+- tools for making unit tests (load level, teleport player, etc)
+- create fully automatic unit tests
+- create semi-automatic unit tests
